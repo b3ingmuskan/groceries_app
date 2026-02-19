@@ -28,8 +28,30 @@ environment:
 # the latest version available on pub.dev. To see which dependencies have newer
 # versions available, run `flutter pub outdated`.
 dependencies:
+  http: ^1.1.0
+
+  geolocator: ^10.1.0
+  geocoding: ^2.1.0
+
+  confetti: ^0.7.0
   flutter:
     sdk: flutter
+
+
+  shared_preferences: ^2.2.2
+  pdf: ^3.11.3
+  permission_handler: ^11.1.0
+  youtube_player_flutter: ^9.1.3
+  flutter_native_splash: ^2.4.1
+  shimmer: ^3.0.0
+  image_picker: ^1.0.7
+  share_plus: ^7.2.0
+  path_provider: ^2.1.3
+  smooth_page_indicator: ^1.1.0
+
+
+
+
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
@@ -37,8 +59,15 @@ dependencies:
   pinput: ^5.0.2
 
 dev_dependencies:
+  flutter_launcher_icons: ^0.13.1
   flutter_test:
     sdk: flutter
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/Galleryicon.png"
+
 
   # The "flutter_lints" package below contains a set of recommended lints to
   # encourage good coding practices. The lint set provided by the package is
@@ -46,12 +75,23 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^5.0.0
+flutter_native_splash:
+  color: "#000000"
+  image: assets/images/Chat.png
+  android: true
+  ios: true
+  android_12:
+    image: assets/images/Chat.png
+    icon_background_color: "#000000"
+
+
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
 
 # The following section is specific to Flutter packages.
 flutter:
+
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
@@ -61,14 +101,126 @@ flutter:
   # To add assets to your application, add an assets section, like this:
   assets:
     - assets/images/menu.png
-    - assets/images/black.jpeg
     - assets/images/sneakers1.jpeg
     - assets/images/watch.jpeg
     - assets/images/sweater2.jpeg
     - assets/images/sneakers1.jpeg
     - assets/images/black.jpeg
     - assets/images/sneakershome.jpeg
-    - assets/images/black.jpeg
+    - assets/images/redshoe.jpg
+    - assets/images/Pinkyshoe.png
+    - assets/images/bike.jpg
+    - assets/images/helmat.jpg
+    - assets/images/studygirl.jpg
+    - assets/images/girl.jpg
+    - assets/images/hair.jpg
+    - assets/images/time.jpg
+    - assets/images/coding.jpg
+    - assets/images/Chat.png
+    - assets/images/Discover.png
+    - assets/images/Fav.png
+    - assets/images/Upload.png
+    - assets/images/Galleryicon.png
+    - assets/images/splashg.png
+    - assets/images/onboardingapp_g.png
+    - assets/images/Group.png
+    - assets/images/Mask Group.png
+    - assets/images/Flag.png
+    - assets/images/google.png
+    - assets/images/facebook_button.png
+    - assets/images/icong.png
+    - assets/images/frame.png
+    - assets/images/illustration.png
+    - assets/images/zoneg.png
+    - assets/images/areag.png
+    - assets/images/buttong.png
+    - assets/images/loging.png
+    - assets/images/carrotg.png
+    - assets/images/signgrocery.png
+    - assets/images/bannerg.png
+    - assets/images/ag.png
+    - assets/images/bananaimageg.jpeg
+    - assets/images/gg.png
+    - assets/images/gimage.png
+    - assets/images/cg.png
+    - assets/images/chi.png
+    - assets/images/rg.jpeg
+    - assets/images/groceryp.png
+    - assets/images/chicken.png
+    - assets/images/drink.png
+    - assets/images/fish.png
+    - assets/images/ghee.png
+    - assets/images/milk.png
+    - assets/images/veg.png
+    - assets/images/snacks.png
+    - assets/images/pepsi.png
+    - assets/images/cola.png
+    - assets/images/sprite.png
+    - assets/images/orange.png
+    - assets/images/grape.png
+    - assets/images/coke.png
+    - assets/images/noodles.png
+    - assets/images/red_eggs.png
+    - assets/images/white_eggs.png
+    - assets/images/pasta.png
+    - assets/images/Megg.png
+    - assets/images/Eegg.png
+    - assets/images/Gbell.png
+    - assets/images/GEggs.png
+    - assets/images/GGinger.png
+    - assets/images/GOrganic.png
+    - assets/images/Gcan.png
+    - assets/images/Gcoke.png
+    - assets/images/Gapple.png
+    - assets/images/Gcoca.png
+    - assets/images/Gpepsican.png
+    - assets/images/Gfilter.png
+    - assets/images/bucket.png
+    - assets/images/Gprofile.png
+    - assets/images/orange2.jpg
+    - assets/images/grapes.png
+    - assets/images/mango2.jpg
+    - assets/images/lasun.jpg
+    - assets/images/fish.jpg
+    - assets/images/staw.jpg
+    - assets/images/coriander2.jpg
+    - assets/images/brocilli2.jpg
+    - assets/images/onion2.jpg
+    - assets/images/Eggs2.jpg
+    - assets/images/roast.jpg
+    - assets/images/blackgrapes.jpg
+    - assets/images/berries.jpg
+    - assets/images/chiku.jpg
+    - assets/images/carrot.jpg
+    - assets/images/roastfish2.jpg
+    - assets/images/wheat2.jpg
+    - assets/images/suji2.jpg
+    - assets/images/flour2.jpg
+    - assets/images/corn2.jpg
+    - assets/images/girlavatar.jpg
+    - assets/images/googlepay2.png
+    - assets/images/phonepay.png
+    - assets/images/card.png
+    - assets/images/cash.png
+    - assets/images/paytym2.png
+    - assets/images/delievery.jpg
+    - assets/images/offer.jpg
+    - assets/images/order.jpg
+    - assets/images/prawn.jpg
+    - assets/images/fillet.jpg
+    - assets/images/sunflower.jpg
+    - assets/images/mustard.jpg
+    - assets/images/olive.jpg
+    - assets/images/buffalo.jpg
+    - assets/images/riceBran2.jpg
+    - assets/images/potatochips.jpg
+    - assets/images/butter.jpg
+    - assets/images/bread.jpg
+    - assets/images/vegpuff.jpg
+    - assets/images/salted.jpg
+    - assets/images/choclatemuffin.jpg
+
+
 
     # An image asset can refer to one or more resolution-specific "variants", see
     # https://flutter.dev/to/resolution-aware-images

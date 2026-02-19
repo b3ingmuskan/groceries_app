@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 class HomePages extends StatelessWidget {
   HomePages({super.key});
 
-  List Names = ["Cappuccino", "Espresso", "Latte", "Flat Wallio"];
+  List Names = ["Cappuccino", "Espresso", "Latte", "Flat Coffee"];
 
   @override
   Widget build(BuildContext context) {
